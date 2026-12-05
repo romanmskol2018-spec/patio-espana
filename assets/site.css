@@ -204,3 +204,89 @@ summary::-webkit-details-marker { display: none }
   .policy-head h1 { font-size: 1.67rem }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto } }
+
+/* Catalogue and contact details */
+.header-inner { gap: clamp(16px, 2.7vw, 40px) }
+.header-number { font-variant-numeric: tabular-nums; white-space: nowrap }
+.mobile-call { display: none }
+.hero-note { margin-top: 12px; color: var(--muted); font-size: .91rem }
+.catalog-heading { margin-bottom: 12px }
+.catalog-intro { max-width: 77ch; color: var(--muted); margin: 0 0 26px }
+.offers-grid { align-items: stretch }
+.service-card { display: flex; flex-direction: column }
+.service-card .card-art { height: auto; aspect-ratio: 2.5 }
+.service-card .card-content { display: flex; flex: 1; flex-direction: column; padding-bottom: 18px }
+.service-card .card-content>p { min-height: 0; margin-bottom: 16px }
+.offer-terms { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: auto; margin-bottom: 14px; padding-top: 10px }
+.offer-terms>strong { color: var(--blue); font-size: clamp(1.38rem, 2.1vw, 1.94rem); line-height: 1.2; letter-spacing: -.05em; font-weight: 650; white-space: nowrap }
+.offer-terms>span { display: flex; gap: 6px; align-items: flex-start; color: var(--muted); font-size: .76rem; line-height: 1.32 }
+.offer-terms .icon { width: 14px; height: 14px; margin-top: 2px }
+.offer-terms b { display: block; color: var(--ink); margin-top: 2px; font-size: .9rem; font-weight: 590 }
+.offer-link { display: inline-flex; align-items: center; justify-content: center; text-align: center; min-height: 43px; padding: 8px 12px; color: var(--blue); background: #edf0fc; border-radius: 7px; text-decoration: none; font-weight: 600; font-size: .92rem }
+.offer-link:hover { color: white; background: var(--blue) }
+.graphic { overflow: hidden; isolation: isolate; display: grid; place-items: center }
+.graphic.consult { background: #cad7fb }
+.graphic.documents { background: #f5d485 }
+.graphic::before { content: ''; position: absolute; z-index: -1; width: 100%; aspect-ratio: 1; left: 36%; top: -25%; border-radius: 50%; border: 20px double #adbff0 }
+.graphic.documents::before { border-radius: 12%; transform: rotate(30deg); border-color: #e8ba5b }
+.service-symbol { display: grid; place-items: center; width: 74px; aspect-ratio: 1; color: var(--blue); background: #fbf9f2; border-radius: 50%; transform: rotate(-9deg); box-shadow: 4px 5px 0 #8298d2 }
+.service-symbol .icon { width: 31px; height: 31px }
+.documents .service-symbol { color: #79500f; border-radius: 12px; transform: rotate(9deg); box-shadow: 4px 5px 0 #caa34d }
+.cost-note { display: flex; align-items: baseline; gap: 28px; padding: 18px 22px; background: #e4e9f1; border-radius: 10px; margin-top: 20px }
+.cost-note strong { flex-shrink: 0; letter-spacing: -.02em }
+.cost-note p { color: var(--muted); font-size: .96rem }
+.resources-block { margin-top: 42px }
+.resources-block>h3 { font-size: clamp(1.45rem,2.4vw,2.15rem); letter-spacing: -.045em; margin: 0 0 18px; font-weight: 620 }
+.resource-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px }
+.resource-grid .card { display: grid; grid-template-columns: .62fr 1fr }
+.resource-grid .card-art { height: 100%; aspect-ratio: auto; min-height: 175px }
+.resource-grid .card-content { padding: 16px 16px 0 }
+.resource-grid .card-content>p { min-height: 0 }
+.resource-grid .paper { width: 69% }
+.resource-grid .paper b { font-size: clamp(1.12rem,1.6vw,1.55rem) }
+.closing { background: var(--blue-dark); color: #fff }
+.closing-inner { display: flex; justify-content: space-between; align-items: center; gap: 35px; padding-block: clamp(34px,4.7vw,70px) }
+.closing h2 { font-size: clamp(1.9rem,3.3vw,3rem) }
+.closing p { color: #e1e6ff; max-width: 62ch; margin-top: 13px }
+.light { color: var(--ink); background: var(--gold); white-space: nowrap }
+.light:hover { background: #ffda7c }
+.office-link { display: block; width: fit-content; color: #fff; margin: 12px auto 0; font-size: .94rem }
+.sales-contacts { grid-template-columns: 1fr .9fr }
+.contact-list .big-number { font-size: clamp(1.6rem,2.4vw,2.12rem); color: var(--ink); line-height: 1.3; white-space: nowrap }
+.contact-list .sample-copy { color: var(--muted); font-weight: 410; font-size: .95rem; letter-spacing: normal; max-width: 48ch }
+.contact-list .metro { display: flex; gap: 6px; align-items: center; color: var(--muted); font-size: .95rem; letter-spacing: normal }
+.metro i { font-style: normal; color: #414750; font-weight: 750 }
+#phone:target { background: #f4edce; border-radius: 8px; padding-inline: 14px }
+.consult-panel { border: 1px solid #d5dced; border-radius: 17px; overflow: hidden; background: white; scroll-margin-top: 15px }
+.consult-panel-head { padding: clamp(22px,3vw,37px); background: #e9edf8 }
+.consult-panel-head h2 { margin: 11px 0; font-size: clamp(1.7rem,2.65vw,2.42rem) }
+.consult-panel-head p,#topic-advice { color: var(--muted) }
+.consult-panel-body { padding: clamp(22px,3vw,37px) }
+.topic-choice label { display: block; font-size: .92rem; font-weight: 620; margin-bottom: 7px }
+.topic-choice select { width: 100%; min-height: 46px; border: 1px solid #aeb8d3; border-radius: 6px; background: white; color: var(--ink); font: inherit; padding: 8px 10px }
+.topic-choice select:focus-visible { outline: 3px solid #5366cf; outline-offset: 3px }
+#topic-advice { margin: 13px 0 21px }
+.contact-action { width: 100% }
+.call-checklist { display: block; width: fit-content; color: var(--blue); margin: 15px auto 0; font-size: .95rem }
+@media (max-width: 1000px) {
+  .header-inner { gap: 16px }
+  .main-nav { gap: 18px }
+  .cost-note { display: grid; gap: 5px }
+  .resource-grid .card { display: block }
+  .resource-grid .card-art { height: auto; aspect-ratio: 2.5; min-height: 0 }
+}
+@media (max-width: 760px) {
+  .mobile-call { display: inline }
+  .header-number { display: none }
+  .sales-contacts { grid-template-columns: 1fr }
+  .closing-inner { flex-direction: column; align-items: flex-start; gap: 20px }
+  .office-link { margin-left: 0 }
+  .offer-terms { padding-top: 2px }
+}
+@media (max-width: 540px) {
+  .resource-grid { grid-template-columns: 1fr }
+  .service-card .card-art { aspect-ratio: 2.35 }
+  .hero-actions { align-items: flex-start; gap: 12px 18px }
+  .hero-actions .plain-link { align-self: center }
+  .header-inner { gap: 8px }
+}
