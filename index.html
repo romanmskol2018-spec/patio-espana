@@ -92,5 +92,40 @@
 <ol><li><span class="step" aria-hidden="true">01</span><div><h3>Обсуждаем переезд</h3><p>За 15 минут уточняем, кто едет, где вы будете работать или учиться, какой срок переезда для вас важен.</p></div></li>
 <li><span class="step" aria-hidden="true">02</span><div><h3>Согласуем смету и календарь</h3><p>Вы видите стоимость сопровождения, отдельные расходы и порядок сбора документов до начала работы.</p></div></li>
 <li><span class="step" aria-hidden="true">03</span><div><h3>Сверяем пакет перед подачей</h3><p>Проверяем комплектность, имена и даты в справках и переводах. Передаём список исправлений и объясняем следующий шаг.</p></div></li></ol></section>
-<section class="closing"><div class="wrap closing-inner"><div><h2>С чего начать ваш переезд?</h2><p>Расскажите о планах. На первом звонке обсудим подходящую программу, бюджет и первый документ, который стоит заказать.</p></div><div><a class="button light" href="./contacts.html?service=consult#consultation"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-3 2a14 14 0 0 0 6 6l2-3 5 2v3c0 2-1 3-3 3C10 20 4 14 3 6c0-2 0-3 2-3Z"/></svg>Получить консультацию</a><a class="office-link" href="./contacts.html#office">Москва, м. Таганская · Пн–пт 09:30–18:30</a></div></div></section>
+<section id="consultation-request" class="callback" aria-labelledby="callback-heading">
+  <div class="wrap callback-layout">
+    <div class="callback-portrait">
+      <img src="./assets/consultation-call.webp" srcset="./assets/consultation-call-small.webp 590w, ./assets/consultation-call.webp 990w" sizes="(max-width: 760px) 95vw, (max-width: 1400px) 43vw, 560px" width="990" height="1485" loading="lazy" decoding="async" alt="Женщина в светлом офисе разговаривает по телефону">
+      <div class="callback-caption">
+        <h2 id="callback-heading">Обсудим ваш<br>переезд в Испанию?</h2>
+        <p>Начнём с ваших планов и разберём, какие документы понадобятся именно вам.</p>
+      </div>
+    </div>
+    <div class="callback-panel">
+      <div class="callback-meta"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-3 2a14 14 0 0 0 6 6l2-3 5 2v3c0 2-1 3-3 3C10 20 4 14 3 6c0-2 0-3 2-3Z"/></svg><span>15 минут по телефону</span><span class="callback-separator" aria-hidden="true">/</span><strong>Бесплатно</strong></div>
+      <h3 id="callback-title">Первая консультация</h3>
+      <form class="callback-form" aria-labelledby="callback-title" hidden>
+        <div class="callback-fields">
+          <div class="callback-field"><label for="callback-name">Ваше имя</label><input id="callback-name" type="text" autocomplete="given-name" maxlength="70" placeholder="Например, Анна" required></div>
+          <div class="callback-field"><label for="callback-phone">Телефон для связи</label><input id="callback-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32" placeholder="+7 (___) ___-__-__" required></div>
+        </div>
+        <div class="callback-field"><label for="callback-topic">Что хотите обсудить?</label>
+          <select id="callback-topic"><option value="consult">Пока выбираю программу</option><option value="remote">ВНЖ для удалённой работы</option><option value="residence">ВНЖ без права на работу</option><option value="study">Учебная виза</option><option value="family">Воссоединение семьи</option><option value="documents">Проверка документов</option></select>
+        </div>
+        <button class="button callback-primary" type="submit">Подготовить заявку</button>
+        <p class="callback-fine">Демонстрационная форма. Заявка останется в вашем браузере. <a href="./privacy.html#questions">Подробнее о данных</a></p>
+      </form>
+      <noscript><p class="callback-fallback">Темы консультаций и адрес московского офиса доступны на <a href="./contacts.html#consultation">странице контактов</a>.</p></noscript>
+      <div class="callback-review" hidden>
+        <h4 tabindex="-1">Черновик заявки готов</h4>
+        <p>Проверьте данные. Можно скопировать заявку или вернуться к редактированию.</p>
+        <label for="callback-draft" class="sr-only">Текст заявки</label>
+        <textarea id="callback-draft" rows="4" readonly></textarea>
+        <div class="callback-review-actions"><button type="button" class="button callback-primary" data-copy-draft>Скопировать заявку</button><button type="button" class="callback-edit">Изменить</button></div>
+        <p class="callback-status" aria-live="polite"></p>
+      </div>
+      <a class="office-link callback-office" href="./contacts.html#office"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10c0 4.7-7.5 11-7.5 11S4.5 14.7 4.5 10a7.5 7.5 0 0 1 15 0Z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Офис у м. Таганская <span>· Пн–пт 09:30–18:30</span></span></a>
+    </div>
+  </div>
+</section>
 </main><footer class="footer"><div class="wrap footer-inner"><div><a class="brand" href="./index.html" aria-label="Patio — главная"><svg class="brand-mark" aria-hidden="true" viewBox="0 0 50 50" fill="none"><rect width="50" height="50" rx="13" fill="#263FAD"/><path d="M10 38V23a15 15 0 0 1 30 0v15h-5V23a10 10 0 0 0-20 0v15Z" fill="#FAF8EF"/><path d="M20 38V24a5 5 0 0 1 10 0v14Z" fill="#F8C64D"/></svg><span>patio<span class="brand-period">.</span></span></a><p>Сопровождение по ВНЖ Испании в Москве</p></div><nav aria-label="Ссылки в подвале"><a href="./index.html">Главная</a><a href="./contacts.html">Контакты</a><a href="./privacy.html">Политика конфиденциальности</a></nav></div></footer></body></html>

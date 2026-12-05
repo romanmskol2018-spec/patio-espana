@@ -66,3 +66,62 @@ if (finder) {
   goal.addEventListener('change', updateProgram);
   window.addEventListener('pageshow', updateProgram);
 }
+
+const callbackForm = document.querySelector('.callback-form');
+if (callbackForm) {
+  const panel = callbackForm.closest('.callback-panel');
+  const review = panel.querySelector('.callback-review');
+  const clientName = callbackForm.querySelector('#callback-name');
+  const phone = callbackForm.querySelector('#callback-phone');
+  const subject = callbackForm.querySelector('#callback-topic');
+  const draft = review.querySelector('#callback-draft');
+  const status = review.querySelector('.callback-status');
+
+  for (const field of [clientName, phone]) {
+    field.addEventListener('input', () => field.setCustomValidity(''));
+  }
+
+  callbackForm.addEventListener('submit', event => {
+    event.preventDefault();
+    const nameValue = clientName.value.trim();
+    const phoneValue = phone.value.trim();
+    const digits = phoneValue.replace(/\D/g, '');
+    const validPhone = /^\+?[0-9\s().-]+$/.test(phoneValue) && digits.length >= 7 && digits.length <= 15;
+    clientName.setCustomValidity(nameValue ? '' : 'Введите имя.');
+    phone.setCustomValidity(validPhone ? '' : 'Укажите номер с кодом страны или города.');
+    if (!callbackForm.reportValidity()) return;
+
+    draft.value = [
+      'Заявка на консультацию Patio',
+      'Имя: ' + nameValue,
+      'Телефон: ' + phoneValue,
+      'Тема: ' + subject.selectedOptions[0].textContent,
+    ].join('\n');
+    status.textContent = '';
+    callbackForm.hidden = true;
+    review.hidden = false;
+    review.querySelector('h4').focus();
+  });
+
+  review.querySelector('.callback-edit').addEventListener('click', () => {
+    draft.value = '';
+    review.hidden = true;
+    callbackForm.hidden = false;
+    clientName.focus();
+  });
+
+  review.querySelector('[data-copy-draft]').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(draft.value);
+      status.textContent = 'Заявка скопирована.';
+    } catch {
+      draft.focus();
+      draft.select();
+      status.textContent = 'Текст выделен. Выберите «Копировать» на устройстве.';
+    }
+  });
+
+  const selectedGoal = document.querySelector('#relocation-goal');
+  selectedGoal?.addEventListener('change', () => { subject.value = selectedGoal.value; });
+  callbackForm.hidden = false;
+}
