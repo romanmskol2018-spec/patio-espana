@@ -43,3 +43,26 @@ if (topic) {
   topic.closest('.topic-choice').hidden = false;
   topic.addEventListener('change', showAdvice);
 }
+
+const finder = document.querySelector('.program-finder');
+if (finder) {
+  const goal = finder.elements.namedItem('service');
+  const result = finder.querySelector('.finder-result');
+
+  function updateProgram() {
+    const option = goal.selectedOptions[0];
+    const offer = document.getElementById(option.value);
+    const terms = offer.querySelector('.offer-terms');
+
+    result.querySelector('[data-program-name]').textContent = offer.querySelector('h3').textContent;
+    result.querySelector('[data-program-price]').textContent = terms.querySelector('strong').textContent;
+    result.querySelector('[data-program-stage]').textContent = terms.querySelector('.service-stage').textContent;
+    result.querySelector('[data-program-duration]').textContent = terms.querySelector('b').textContent;
+    result.querySelector('[data-program-step]').textContent = option.dataset.step;
+    result.hidden = false;
+  }
+
+  updateProgram();
+  goal.addEventListener('change', updateProgram);
+  window.addEventListener('pageshow', updateProgram);
+}
