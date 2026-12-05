@@ -20,6 +20,8 @@
 - Севильский Алькасар — [Andrea Huls Pareja](https://unsplash.com/photos/2EMwCmFOqfY).
 - Кордова — [Sergei Gussev](https://unsplash.com/photos/bVujtDkyISo).
 
+Консультация за документами на главной — [Mikhail Nilov, Pexels](https://www.pexels.com/photo/a-woman-explaining-to-her-client-7734579/), [лицензия Pexels](https://www.pexels.com/license/).
+
 Портрет женщины с телефоном — [MART PRODUCTION, Pexels](https://www.pexels.com/photo/woman-in-black-blazer-holding-clipboard-while-having-a-phone-call-7414946/), [лицензия Pexels](https://www.pexels.com/license/).
 
 Inter распространяется по [SIL Open Font License](assets/Inter-OFL.txt).
